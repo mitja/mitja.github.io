@@ -2,7 +2,6 @@
 title: "Prompt Flower – the teleprompter that follows your voice"
 linkTitle: "Prompt Flower"
 appStoreId: "6832677403"
-siteInTitle: false
 weight: 5
 subtitle: "The teleprompter that follows your voice"
 kicker: "App"
