@@ -1,18 +1,20 @@
 ---
-title: "Prompt Flower"
+title: "Prompt Flower – Teleprompter, der Deiner Stimme folgt"
+linkTitle: "Prompt Flower"
+appStoreId: "6832677403"
 weight: 5
 subtitle: "Teleprompter, der Deiner Stimme folgt"
 kicker: "App"
-status: "Bald im App Store"
-status_note: "Prompt Flower erscheint zuerst für das iPhone. Für Android läuft bald eine Beta über Google Play – trag Dich gern als Tester ein."
+status: "Im App Store"
+status_note: "Für das iPhone mit iOS 17 oder neuer, kostenlos laden. Für Android läuft bald eine Beta über Google Play – trag Dich gern als Tester ein."
 teaser: "Du sprichst, Prompt Flower liest mit: Machst Du eine Pause, wartet der Text, wirst Du schneller, zieht er mit. Mit Aufnahme, Untertiteln aus Deinem Skript und Rohschnitt. Auf Deutsch und Englisch, komplett auf dem iPhone."
 summary: "Prompt Flower hört zu und scrollt den Text genau so schnell, wie Du sprichst. Pausen, Tempowechsel und spontane Einschübe sind kein Problem. Die Spracherkennung läuft vollständig auf dem Gerät: Kein Ton und kein Text gehen ins Internet."
 primary:
+  text: "Im App Store laden"
+  url: "https://apps.apple.com/app/prompt-flower-teleprompter/id6832677403"
+secondary:
   text: "Android-Beta: als Tester anmelden"
   url: "mailto:support@mitjamartini.com?subject=PromptFlower%20Android-Beta&body=Ich%20m%C3%B6chte%20die%20Android-Beta%20von%20PromptFlower%20testen.%0AGer%C3%A4t%3A%20"
-secondary:
-  text: "Fragen? support@mitjamartini.com"
-  url: "mailto:support@mitjamartini.com?subject=PromptFlower"
 showDate: false
 showReadingTime: false
 showWordCount: false

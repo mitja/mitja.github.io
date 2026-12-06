@@ -1,18 +1,20 @@
 ---
-title: "Prompt Flower"
+title: "Prompt Flower – the teleprompter that follows your voice"
+linkTitle: "Prompt Flower"
+appStoreId: "6832677403"
 weight: 5
 subtitle: "The teleprompter that follows your voice"
 kicker: "App"
-status: "Coming to the App Store"
-status_note: "Prompt Flower launches on iPhone first. An Android beta on Google Play follows soon – feel free to sign up as a tester."
+status: "On the App Store"
+status_note: "For iPhone with iOS 17 or later, free to download. An Android beta on Google Play follows soon – feel free to sign up as a tester."
 teaser: "You speak, Prompt Flower reads along: pause and the script waits, speed up and it keeps up. With recording, subtitles from your script and a rough cut. In English and German, entirely on your iPhone."
 summary: "Prompt Flower listens and scrolls the script exactly as fast as you speak. Pauses, changes of pace and spontaneous asides are no problem. Speech recognition runs entirely on the device: no audio and no text go to the internet."
 primary:
+  text: "Download on the App Store"
+  url: "https://apps.apple.com/app/prompt-flower-teleprompter/id6832677403"
+secondary:
   text: "Android beta: sign up as a tester"
   url: "mailto:support@mitjamartini.com?subject=PromptFlower%20Android%20beta&body=I%27d%20like%20to%20test%20the%20PromptFlower%20Android%20beta.%0ADevice%3A%20"
-secondary:
-  text: "Questions? support@mitjamartini.com"
-  url: "mailto:support@mitjamartini.com?subject=PromptFlower"
 showDate: false
 showReadingTime: false
 showWordCount: false

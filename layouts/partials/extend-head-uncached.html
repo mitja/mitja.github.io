@@ -36,3 +36,12 @@
 {{- if .IsHome }}
 <link rel="alternate" hreflang="x-default" href="{{ .Site.BaseURL }}">
 {{- end }}
+
+{{- /*
+  Smart App Banner in Safari on iPhone: app pages set appStoreId in their
+  front matter (the number after "id" in the App Store link). Shown by Safari
+  itself, no script and no external request.
+*/ -}}
+{{- with .Params.appStoreId }}
+<meta name="apple-itunes-app" content="app-id={{ . }}">
+{{- end }}
