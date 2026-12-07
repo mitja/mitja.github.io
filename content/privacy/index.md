@@ -16,7 +16,7 @@ sharingLinks : false
 ---
 
 
-Last updated: 19 November 2026
+Last updated: 6 December 2026
 
 ## Controller
 
@@ -41,7 +41,7 @@ This statement covers all my offerings:
 * the website **noctulog.com** and the app **Noctulog** (section below),
 * the website **datacenterbaron.com** and the game **Data Center Baron** (section below),
 * the website **notabrief.com** and the software **Nota** (section below),
-* the product websites **vaicoa.com**, **ortszeit.app**, **ownpaas.com** and **paasbox.com**,
+* the product websites **vaicoa.com**, **ortszeit.app**, **ownpaas.com**, **paasbox.com** and **cloudviewer.app**,
 * the website of the podcast **KI Bauer** (**kibauer.de** and **kibauer.com**),
 * e-mails you send me or receive from me.
 
@@ -68,7 +68,7 @@ I use the following providers. Where they process data on my behalf, I have a da
 
 * **Server log files.** When you open a page, your browser necessarily sends data that the web server logs: date and time, the page requested, the status code, the amount of data transferred, the referrer URL, the browser identification (type, version, operating system) and the IP address. I use this data to deliver the services, find errors and fend off attacks, and do not combine it with other data. The legal basis is my legitimate interest in secure, working websites (Art. 6(1)(f) GDPR). On my servers at Hetzner the logs are kept for at most 90 days and then deleted; for the pages on GitHub Pages, GitHub keeps logs under its own rules.
 * **TLS encryption.** All pages are served encrypted (HTTPS) only, so third parties cannot read the data transferred.
-* **Reach measurement with Umami.** On my websites (mitjamartini.com, training.mitjamartini.com, promptflower.com, noctulog.com, datacenterbaron.com, vaicoa.com, ortszeit.app, ownpaas.com, paasbox.com, kibauer.de) I measure how often which pages are visited with Umami, self-hosted open-source software on my server at Hetzner. Umami sets no cookies, stores nothing on your device and does not store your IP address; it records the page visited, the referrer URL, browser, operating system, device type, screen size and the country derived from the IP address. I only look at aggregated numbers and pass nothing to third parties. The legal basis is my legitimate interest in improving the content (Art. 6(1)(f) GDPR). You can prevent the measurement by blocking scripts from umami.mitja.app; most of my websites also respect your browser's "Do Not Track" setting.
+* **Reach measurement with Umami.** On my websites (mitjamartini.com, training.mitjamartini.com, promptflower.com, noctulog.com, datacenterbaron.com, vaicoa.com, ortszeit.app, ownpaas.com, paasbox.com, cloudviewer.app, kibauer.de) I measure how often which pages are visited with Umami, self-hosted open-source software on my server at Hetzner. Umami sets no cookies, stores nothing on your device and does not store your IP address; it records the page visited, the referrer URL, browser, operating system, device type, screen size and the country derived from the IP address. I only look at aggregated numbers and pass nothing to third parties. The legal basis is my legitimate interest in improving the content (Art. 6(1)(f) GDPR). You can prevent the measurement by blocking scripts from umami.mitja.app; most of my websites also respect your browser's "Do Not Track" setting.
 * **Links to podcast platforms.** kibauer.de links to the podcast on Apple Podcasts, Spotify, YouTube and Overcast. These links only take effect when you click them; from then on, that platform's privacy policy applies.
 * **Videos on YouTube.** Some blog posts show a preview image of a video, stored on my server, that links to the video on YouTube. Nothing is loaded from YouTube or Google while you read the page. Only when you click the image does YouTube (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland) open in a new tab; from then on Google's privacy policy applies: https://policies.google.com/privacy
 * **Language and colour scheme.** If you choose a language or a colour scheme, your browser remembers it in local storage (e.g. `mm-lang`). These values never leave your browser. This is strictly necessary for the function you asked for (§ 25(2) no. 2 TDDDG).

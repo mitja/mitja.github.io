@@ -18,7 +18,7 @@ title: Datenschutz
 ---
 
 
-Stand: 19. November 2026
+Stand: 6. Dezember 2026
 
 ## Verantwortliche Stelle
 
@@ -43,7 +43,7 @@ Diese Erklärung gilt für alle meine Angebote:
 * die Website **noctulog.com** und die App **Noctulog** (Abschnitt unten),
 * die Website **datacenterbaron.com** und das Spiel **Data Center Baron** (Abschnitt unten),
 * die Website **notabrief.com** und die Software **Nota** (Abschnitt unten),
-* die Produkt-Websites **vaicoa.com**, **ortszeit.app**, **ownpaas.com** und **paasbox.com**,
+* die Produkt-Websites **vaicoa.com**, **ortszeit.app**, **ownpaas.com**, **paasbox.com** und **cloudviewer.app**,
 * die Website des Podcasts **KI Bauer** (**kibauer.de** und **kibauer.com**),
 * E-Mails, die Du mir schreibst oder die Du von mir bekommst.
 
@@ -70,7 +70,7 @@ Ich setze folgende Dienstleister ein. Wo sie Daten in meinem Auftrag verarbeiten
 
 * **Server-Logfiles.** Beim Aufruf einer Seite überträgt Dein Browser technisch bedingt Daten, die der Webserver protokolliert: Datum und Uhrzeit, die aufgerufene Seite, den Statuscode, die übertragene Datenmenge, die Referrer-URL, die Browserkennung (Typ, Version, Betriebssystem) und die IP-Adresse. Ich nutze diese Daten, um die Dienste auszuliefern, Fehler zu finden und Angriffe abzuwehren, und führe sie nicht mit anderen Daten zusammen. Rechtsgrundlage ist mein berechtigtes Interesse an sicheren und funktionierenden Websites (Art. 6 Abs. 1 lit. f DSGVO). Auf meinen Servern bei Hetzner werden die Logs höchstens 90 Tage aufbewahrt und dann gelöscht; für die Seiten auf GitHub Pages speichert GitHub die Logs nach seinen eigenen Regeln.
 * **TLS-Verschlüsselung.** Alle Seiten werden nur verschlüsselt (HTTPS) ausgeliefert, damit Dritte die übertragenen Daten nicht mitlesen können.
-* **Reichweitenmessung mit Umami.** Auf meinen Websites (mitjamartini.com, training.mitjamartini.com, promptflower.com, noctulog.com, datacenterbaron.com, vaicoa.com, ortszeit.app, ownpaas.com, paasbox.com, kibauer.de) messe ich mit Umami, einer selbst betriebenen Open-Source-Software auf meinem Server bei Hetzner, welche Seiten wie oft aufgerufen werden. Umami setzt keine Cookies, speichert nichts auf Deinem Gerät und speichert Deine IP-Adresse nicht; erfasst werden die aufgerufene Seite, die Referrer-URL, Browser, Betriebssystem, Gerätetyp, Bildschirmgröße und das aus der IP-Adresse abgeleitete Land. Ich werte nur zusammengefasste Zahlen aus und gebe nichts an Dritte weiter. Rechtsgrundlage ist mein berechtigtes Interesse, die Inhalte zu verbessern (Art. 6 Abs. 1 lit. f DSGVO). Du kannst die Messung verhindern, indem Du Skripte von umami.mitja.app blockierst; die meisten meiner Websites berücksichtigen außerdem die Einstellung „Do Not Track“ Deines Browsers.
+* **Reichweitenmessung mit Umami.** Auf meinen Websites (mitjamartini.com, training.mitjamartini.com, promptflower.com, noctulog.com, datacenterbaron.com, vaicoa.com, ortszeit.app, ownpaas.com, paasbox.com, cloudviewer.app, kibauer.de) messe ich mit Umami, einer selbst betriebenen Open-Source-Software auf meinem Server bei Hetzner, welche Seiten wie oft aufgerufen werden. Umami setzt keine Cookies, speichert nichts auf Deinem Gerät und speichert Deine IP-Adresse nicht; erfasst werden die aufgerufene Seite, die Referrer-URL, Browser, Betriebssystem, Gerätetyp, Bildschirmgröße und das aus der IP-Adresse abgeleitete Land. Ich werte nur zusammengefasste Zahlen aus und gebe nichts an Dritte weiter. Rechtsgrundlage ist mein berechtigtes Interesse, die Inhalte zu verbessern (Art. 6 Abs. 1 lit. f DSGVO). Du kannst die Messung verhindern, indem Du Skripte von umami.mitja.app blockierst; die meisten meiner Websites berücksichtigen außerdem die Einstellung „Do Not Track“ Deines Browsers.
 * **Links zu Podcast-Plattformen.** kibauer.de verlinkt den Podcast bei Apple Podcasts, Spotify, YouTube und Overcast. Diese Links wirken erst, wenn Du sie anklickst; ab dann gilt die Datenschutzerklärung der jeweiligen Plattform.
 * **Videos auf YouTube.** Einige Blogartikel zeigen ein Vorschaubild eines Videos, das auf meinem Server liegt, und verlinken das Video auf YouTube. Beim Lesen der Seite wird nichts von YouTube oder Google geladen. Erst wenn Du auf das Bild klickst, öffnet sich YouTube (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland) in einem neuen Tab; ab dann gilt die Datenschutzerklärung von Google: https://policies.google.com/privacy
 * **Sprachwahl und Farbschema.** Wählst Du eine Sprache oder ein Farbschema, merkt sich Dein Browser das im Local Storage (z. B. `mm-lang`). Diese Werte verlassen Deinen Browser nicht. Das ist für die von Dir gewünschte Funktion unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG).
